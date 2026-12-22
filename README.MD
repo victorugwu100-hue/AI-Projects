@@ -1,28 +1,44 @@
-AI Research Assistant
+# AI Research Assistant
 
-An open-source project exploring practical applications of artificial intelligence for research, information processing and productivity.
+An early-stage open-source project exploring practical uses of generative AI for research, learning, and information processing.
 
-Project Goals
+## Current features
 
-- Develop an AI-powered research assistant.
-- Explore intelligent document summarisation.
-- Simplify information extraction and organisation.
-- Build accessible AI-powered productivity tools.
+- Accepts a research question through a Streamlit interface.
+- Sends the question to Google's Gemini API.
+- Displays the generated response in the app.
+- Lets each user enter their own Gemini API key in a password-style field.
 
-Technologies
+## Requirements
 
-- Python
-- Artificial Intelligence
-- Natural Language Processing
+- Python 3.10 or later
+- A Gemini API key from [Google AI Studio](https://aistudio.google.com/api-keys)
 
-Project Status
+## Run locally
 
-Early development.
+1. Clone this repository.
+2. Install dependencies:
 
-Contributions
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Contributions, suggestions and improvements are welcome.
+3. Start the app:
 
-Licence
+   ```bash
+   streamlit run MAIN.PY
+   ```
 
-MIT License.
+4. Open the local URL shown by Streamlit, enter your Gemini API key in the app, and submit a question.
+
+## API key safety
+
+Do not commit API keys, passwords, or other secrets to this repository. The app asks each user to enter their own key at runtime. Avoid sharing screenshots that reveal a key. Google API usage may be subject to quotas, billing, and regional/model availability.
+
+## Project status
+
+Early development. The project has not yet been independently tested or deployed as a public hosted application.
+
+## Contributing
+
+Issues, bug reports, documentation improvements, and pull requests are welcome. Please describe changes clearly and test them before submitting a pull request.
